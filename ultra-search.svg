@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 246" width="420" height="246">
+<defs>
+<radialGradient id="bg"><stop stop-color="#b594ff" stop-opacity=".28"/><stop offset="1" stop-color="#b594ff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#b594ff" opacity=".105" fill="none"/></pattern>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.pulse{animation:blink 2s ease-in-out infinite alternate}
+.bar{transform-box:fill-box;transform-origin:center;animation:beat 1s ease-in-out infinite alternate}
+.flow{stroke-dasharray:6 12;animation:dash 2s linear infinite}
+.scan{animation:sweep 3s ease-in-out infinite alternate}
+@keyframes beat{to{transform:scaleY(.18)}}
+@keyframes blink{to{opacity:.32}}
+@keyframes dash{to{stroke-dashoffset:-72}}
+@keyframes sweep{to{transform:translateY(136px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="420" height="246" rx="20" fill="#090f20"/><rect width="420" height="246" rx="20" fill="url(#bg)"/><rect width="420" height="246" rx="20" fill="url(#grid)"/>
+<g fill="none" stroke="#b594ff" stroke-linecap="round" stroke-linejoin="round">
+<path opacity=".6" stroke-width="2" d="M18 40V18H40M380 18H402V40M18 206V228H40M380 228H402V206"/>
+
+<g stroke-width="3"><rect x="54" y="37" width="312" height="66" rx="22" fill="#1c1637"/>
+<circle cx="90" cy="66" r="12" stroke="#fff"/><path d="M99 75l11 11" stroke="#fff"/>
+<text x="318" y="80" fill="white" stroke="none" font-family="Tahoma,Arial,sans-serif" text-anchor="end" font-size="32">اردو خبریں</text>
+<path class="pulse" d="M329 54v32"/><path d="M210 103V124H114V151M210 124H306V151" class="flow"/><circle cx="210" cy="124" r="5" fill="#fff"/>
+<g transform="translate(33 150)"><rect width="162" height="62" rx="13" fill="#241c45"/><text x="81" y="27" text-anchor="middle" font-size="19" font-weight="bold" font-family="Arial,sans-serif" fill="white" stroke="none">Urdu</text><path class="pulse" style="animation-delay:-0s" stroke-width="5" d="M22 43H120"/></g><g transform="translate(225 150)"><rect width="162" height="62" rx="13" fill="#241c45"/><text x="81" y="27" text-anchor="middle" font-size="19" font-weight="bold" font-family="Arial,sans-serif" fill="white" stroke="none">Roman Urdu</text><path class="pulse" style="animation-delay:-2s" stroke-width="5" d="M22 43H83"/></g></g></g></svg>
