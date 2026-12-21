@@ -7,21 +7,24 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<h3>🎙️ <a href="https://github.com/HashimAbbasii/VoiceRideAI">VoiceRide AI</a></h3>
+<a href="https://github.com/HashimAbbasii/VoiceRideAI"><img width="100%" src="./voiceride.svg" alt="VoiceRide audio waveform and route" /></a>
+<h3><a href="https://github.com/HashimAbbasii/VoiceRideAI">VoiceRide AI</a></h3>
 <strong>Voice accessibility</strong>
-<p>Reads Yango Pro and inDrive ride requests aloud in Urdu or Hindi so drivers can hear the details and decide for themselves.</p>
+<p>Reads Yango Pro and inDrive requests aloud in Urdu or Hindi so drivers can hear trip details.</p>
 <code>Android</code> <code>Kotlin</code>
 </td>
 <td width="34%" valign="top">
-<h3>🔎 <a href="https://github.com/HashimAbbasii/Dynammic-Query-Routing-Urdu-ILS">ULTRA · Urdu Search</a></h3>
+<a href="https://github.com/HashimAbbasii/Dynammic-Query-Routing-Urdu-ILS"><img width="100%" src="./ultra-search.svg" alt="ULTRA routing an Urdu news query" /></a>
+<h3><a href="https://github.com/HashimAbbasii/Dynammic-Query-Routing-Urdu-ILS">ULTRA · Urdu Search</a></h3>
 <strong>Information retrieval</strong>
-<p>Searches news in Urdu and Roman Urdu. It detects the query’s script and routes it to the matching BM25 search index.</p>
+<p>Detects Urdu or Roman Urdu and routes each news query to the matching BM25 index.</p>
 <code>Python</code> <code>BM25</code>
 </td>
 <td width="33%" valign="top">
-<h3>🏋️ Gym Fitness AI</h3>
+<img width="100%" src="./gym-fitness.svg" alt="Gym Fitness pose tracking during a squat" />
+<h3>Gym Fitness AI</h3>
 <strong>Computer vision</strong>
-<p>Analyzes body movement in recorded workout videos using offline pose estimation. The prototype supports exercises such as squats.</p>
+<p>Tracks body movement in workout videos to analyze exercises such as squats, entirely offline.</p>
 <code>Pose estimation</code>
 </td>
 </tr>
