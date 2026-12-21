@@ -21,8 +21,8 @@
 <code>Python</code> <code>BM25</code>
 </td>
 <td width="33%" valign="top">
-<img width="100%" src="./gym-fitness.svg" alt="Gym Fitness pose tracking during a squat" />
-<h3>Gym Fitness AI</h3>
+<a href="https://github.com/HashimAbbasii/Gym-Fitness-App"><img width="100%" src="./gym-fitness.svg" alt="Gym Fitness pose tracking during a squat" /></a>
+<h3><a href="https://github.com/HashimAbbasii/Gym-Fitness-App">Gym Fitness AI</a></h3>
 <strong>Computer vision</strong>
 <p>Tracks body movement in workout videos to analyze exercises such as squats, entirely offline.</p>
 <code>Pose estimation</code>
@@ -31,7 +31,7 @@
 <tr>
 <td><a href="https://github.com/HashimAbbasii/VoiceRideAI"><b>View VoiceRide AI →</b></a></td>
 <td><a href="https://github.com/HashimAbbasii/Dynammic-Query-Routing-Urdu-ILS"><b>View ULTRA →</b></a></td>
-<td><em>Private prototype</em></td>
+<td><a href="https://github.com/HashimAbbasii/Gym-Fitness-App"><b>View Gym Fitness →</b></a></td>
 </tr>
 </table>
 
@@ -41,11 +41,37 @@ I have **3+ years of experience** in game development, including multiplayer gam
 
 ![Unity](https://img.shields.io/badge/Unity-252339?style=flat-square&logo=unity) ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-252339?style=flat-square&logo=unrealengine) ![Godot](https://img.shields.io/badge/Godot-315479?style=flat-square&logo=godotengine&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-AC4326?style=flat-square&logo=html5&logoColor=white)
 
-My portfolio includes 15 short videos. Choose **Projects** to browse by engine or explore AR and VR, then select a thumbnail to watch a demo.
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://hashim-shazad.vercel.app/media/9.mp4"><img width="100%" src="./rummy.gif" alt="Rummy gameplay" /></a>
+<h3>Rummy</h3>
+<code>Unity</code>
+<p><strong>Multiplayer card game</strong></p>
+<p>Play a hand, build sets and switch between game modes.</p>
+</td>
+<td width="34%" valign="top">
+<a href="https://hashim-shazad.vercel.app/media/12.mp4"><img width="100%" src="./tactical-takeover.gif" alt="Tactical Takeover gameplay" /></a>
+<h3>Tactical Takeover</h3>
+<code>Unreal Engine</code>
+<p><strong>First-person shooter</strong></p>
+<p>Clear rooms and check corners in Operation Night.</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://hashim-shazad.vercel.app/media/2.mp4"><img width="100%" src="./pinewood-dash.gif" alt="Pinewood Dash gameplay" /></a>
+<h3>Pinewood Dash</h3>
+<code>Godot</code>
+<p><strong>Platformer</strong></p>
+<p>Time jumps to collect coins and clear rows of spikes.</p>
+</td>
+</tr>
+<tr>
+<td><a href="https://hashim-shazad.vercel.app/media/9.mp4"><b>Watch gameplay →</b></a></td>
+<td><a href="https://hashim-shazad.vercel.app/media/12.mp4"><b>Watch gameplay →</b></a></td>
+<td><a href="https://hashim-shazad.vercel.app/media/2.mp4"><b>Watch gameplay →</b></a></td>
+</tr>
+</table>
 
-| Selected work | What to explore |
-| --- | --- |
-| [Rummy](https://github.com/HashimAbbasii/Rummy) | Multiplayer card game with multiple game modes |
-| [BackGammonPhoton](https://github.com/HashimAbbasii/BackGammonPhoton) | Backgammon with Photon multiplayer |
-| Virtual Try-On · Geological Metaverse | AR and VR demos in the [project cinema](https://hashim-shazad.vercel.app/) |
+**[Explore all 15 projects in the 3D cinema](https://hashim-shazad.vercel.app/)** · Includes AR and VR demos
 
+Multiplayer source code · [Rummy](https://github.com/HashimAbbasii/Rummy) · [BackGammon Photon](https://github.com/HashimAbbasii/BackGammonPhoton)
