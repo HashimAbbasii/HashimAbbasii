@@ -1,6 +1,8 @@
 # Hashim Shazad
 
-**AI Engineering & Game Development** &nbsp; · &nbsp; [Playable 3D portfolio](https://hashim-shazad.vercel.app/) &nbsp; · &nbsp; [Email me](mailto:abbasihashim30@gmail.com)
+**AI Engineering & Game Development** &nbsp; · &nbsp; [Email me](mailto:abbasihashim30@gmail.com)
+
+<a href="https://hashim-shazad-ai.vercel.app/"><img height="38" src="https://img.shields.io/badge/AI%20Portfolio%20%E2%86%97-76F6CA?style=for-the-badge&amp;logo=python&amp;logoColor=0A2421" alt="AI Portfolio" /></a> &nbsp; <a href="https://hashim-shazad.vercel.app/"><img height="38" src="https://img.shields.io/badge/Game%20Portfolio%20%E2%86%97-FF9464?style=for-the-badge&amp;logo=unity&amp;logoColor=29152B" alt="Game Portfolio" /></a>
 
 ## Featured AI projects
 
